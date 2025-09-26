@@ -260,3 +260,8 @@ components/layout/footer/
 4. Add authentication middleware
 
 
+## BRANCH
+1. The main will be our Production branch.
+2. There will be two other branches: Test and Develop.
+3. Develop --> Test --> Main
+4. For Development base branch will be Develop.
